@@ -1,4 +1,4 @@
-Requirements before downloaed:
+Requirements before downloaded:
 
 Node.js - https://nodejs.org/en/download
 Git - https://git-scm.com/install/
