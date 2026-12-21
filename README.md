@@ -1,4 +1,8 @@
-When you have downloaded the .ZIP folder there will be a lot of files, but open a terminal and run: "cd "$env:USERPROFILE\Desktop"
-dir
-cd kiln-0.9.0" then run, "npm install
-npm start"
+Requirements before downloaed:
+
+Node.js - https://nodejs.org/en/download
+Git - https://git-scm.com/install/
+
+After you have downloaded them, follow the steps: When you have downloaded the .ZIP folder there will be a lot of files, but open a terminal and run: cd "$env:USERPROFILE\Desktop" dir. Then run: 
+npm install
+npm run dev
